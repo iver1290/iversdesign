@@ -657,6 +657,7 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 	font-family:"Poppins";
 	font-weight:100;
 	font-size:48px;
+	width:100%;
 }
 .h3-style{
 	font-family:"Poppins";
@@ -1177,6 +1178,12 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 }
 .p-23-bloc-6-style{
 	font-size:12px;
+}
+.h3-5-style{
+	font-size:24px;
+}
+.h3-13-style{
+	font-size:24px;
 }
 
 /* = Colour
