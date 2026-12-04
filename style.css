@@ -1239,12 +1239,12 @@ url("img/08_SKYLINE%20COLLEGE%20e%20copy%20.webp") 2x);
 .bg-01-Minimalist-20House-20copy{
 	background-image:url("img/01_Minimalist%20House%20copy.webp");
 }
-.bg-KIWI-2004{
-	background-image:url("img/KIWI%2004.png");
-	background-image: -webkit-image-set(url("img/KIWI%2004.webp") 1x,
-url("img/KIWI%2004.webp") 2x);background-image: image-set(url("img/KIWI%2004.png") 1x,
-url("img/KIWI%2004.png") 2x,url("img/KIWI%2004.webp") 1x,
-url("img/KIWI%2004.webp") 2x);
+.bg-KIWI-2003{
+	background-image:url("img/KIWI%2003.png");
+	background-image: -webkit-image-set(url("img/KIWI%2003.webp") 1x,
+url("img/KIWI%2003.webp") 2x);background-image: image-set(url("img/KIWI%2003.png") 1x,
+url("img/KIWI%2003.png") 2x,url("img/KIWI%2003.webp") 1x,
+url("img/KIWI%2003.webp") 2x);
 }
 
 
