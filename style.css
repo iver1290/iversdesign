@@ -1084,7 +1084,7 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 	font-size:12px;
 }
 .h3-bloc-6-style{
-	font-size:12px;
+	font-size:18pt;
 }
 .p-80-bloc-6-style{
 	font-size:12px;
@@ -1258,6 +1258,9 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 }
 .p-our-coffee-style{
 	font-size:14px;
+}
+.p-style{
+	font-size:20px;
 }
 
 /* = Colour
