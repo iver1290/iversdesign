@@ -1106,7 +1106,7 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 	font-size:24px;
 }
 .p-bloc-11-style{
-	font-size:12px;
+	font-size:14px;
 }
 .h2-bloc-40-style{
 	font-size:24px;
@@ -1134,6 +1134,9 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 }
 .img-198-style{
 	width:150px;
+}
+.h3-bloc-11-style{
+	font-size:18px;
 }
 
 /* = Colour
@@ -1406,7 +1409,7 @@ url("img/KIWI%2003.webp") 2x);
 		font-size:18px;
 	}
 	.hero-fill-mask{
-		fill:rgba(0,0,0,0.80);
+		fill:rgba(0,0,0,0.59);
 	}
 	.navbar-logo{
 		font-size:18px;
