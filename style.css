@@ -644,8 +644,8 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 }
 .brand-image{
 	max-width:200px;
-	height:263px;
-	width:200px;
+	height:300px;
+	width:300px;
 }
 .h1-style{
 	font-family:"Poppins";
@@ -1261,6 +1261,9 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 }
 .p-style{
 	font-size:20px;
+}
+.img-157-style{
+	width:300px;
 }
 
 /* = Colour
