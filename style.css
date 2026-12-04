@@ -1063,8 +1063,10 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 	font-size:20px;
 }
 .h2-1-style{
-	font-size:14px;
+	font-size:16px;
 	letter-spacing:1px;
+	font-family:"Poppins";
+	font-weight:100;
 }
 .img-46-notch-2bnot-style{
 	border-radius:0px 0px 0px 0px;
@@ -1184,11 +1186,11 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 
 /* Text colour styles */
 
-.tc-7343{
-	color:var(--swatch-var-7343)!important;
-}
 .tc-4213{
 	color:var(--swatch-var-4213)!important;
+}
+.tc-7343{
+	color:var(--swatch-var-7343)!important;
 }
 .tc-6728{
 	color:var(--swatch-var-6728)!important;
@@ -1365,11 +1367,12 @@ url("img/KIWI%2003.webp") 2x);
 	.hero-heading{
 		font-size:30px;
 	}
-	
-	/* Small Text Margin Offsets */
-	.mg-lg-sm{
-		margin-top: 10px;
-		margin-bottom:40px;
+	.img-coffee-central-style{
+		width:330px;
+	}
+	.p-8-style{
+		width:100%;
+		font-size:12px;
 	}
 	
 }
