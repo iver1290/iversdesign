@@ -137,22 +137,6 @@ nav .dropdown-menu .nav-link{color:rgba(0,0,0,0.6)!important;} /* Maintain Downd
 }
 
 
-/* Background Textures */
-
-.bloc-bg-texture::before{
-	content:"";
-	background-size: 2px 2px;
-	position: absolute;
-	top: 0;
-	bottom: 0;
-	left:0;
-	right:0;
-}
-.texture-darken::before{
-	background: rgba(0,0,0,0.5);
-}
-
-
 /* Background Effects */
 
 .parallax__container {
@@ -258,12 +242,6 @@ nav .dropdown-menu .nav-link{color:rgba(0,0,0,0.6)!important;} /* Maintain Downd
 	border-color:rgba(0,0,0,.3);
 }
 
-/* Row Margin Offsets */
-
-.voffset{
-	margin-top:30px;
-}
-
 
 /* = NavBar
 -------------------------------------------------------------- */
@@ -364,14 +342,6 @@ button{
 	outline: none!important;
 }
 
-.btn-wire{
-	background:transparent!important;
-	border:2px solid transparent;
-}
-.btn-wire:hover{
-	background:transparent!important;
-	border:2px solid transparent;
-}
 .a-block{
 	width:100%;
 	text-align:left;
@@ -381,11 +351,6 @@ button{
 	text-align:center;
 }
 
-/* = Icons
--------------------------------------------------------------- */
-.icon-md{
-	font-size:30px!important;
-}
 
 
 /* = Text & Icon Styles
@@ -400,8 +365,6 @@ button{
 }
 
 
-/* = Cards
--------------------------------------------------------------- */
 .card-sq, .card-sq .card-header, .card-sq .card-footer{
 	border-radius:0;
 }
@@ -429,13 +392,6 @@ button{
 	margin:0;
 }
 
-/* = Forms
--------------------------------------------------------------- */
-
-.form-control{
-	border-color:rgba(0,0,0,.1);
-	box-shadow:none;
-}
 
 
 .carousel-nav-icon{
@@ -471,97 +427,6 @@ button{
 	stroke-width: 2px;
 	fill-rule: evenodd;
 	stroke-linecap:round;
-}
-/* = Lightbox
--------------------------------------------------------------- */
-
-a[data-lightbox]{
-	position: relative;
-	display: block;
-	text-align: center;
-}
-a[data-lightbox]:hover::before{
-	content:"+";
-	font-family: "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial;
-	font-size:32px;
-	line-height: 42px;
-	width:50px;
-	height:50px;
-	margin-left:-25px;
-	border-radius: 50%;
-	background:rgba(0,0,0,.5);
-	color:#FFF;
-	font-weight:100;
-	z-index: 1;
-	position: absolute;
-	top: 50%;
-	left: 50%;
-	transform: translateY(-50%);
-	-webkit-transform: translateY(-50%);
-}
-a[data-lightbox]:hover img{
-	opacity: 0.6;
-	-webkit-animation-fill-mode: none;
-	animation-fill-mode:none;
-}
-.lightbox-caption{
-	padding: 20px;
-	color: #FFF;
-	background: rgba(0,0,0,.5);
-	position: absolute;
-	left: 16px;
-	right: 16px;
-	bottom: 0px;
-}
-.close-lightbox:hover,.next-lightbox:hover, .prev-lightbox:hover{
-	background:rgba(0,0,0,.5);
-}
-.next-lightbox, .prev-lightbox,.close-lightbox{
-	position: absolute;
-	padding:6px;
-	background:rgba(0,0,0,.3);
-	line-height:0;
-	transition: background .2s ease-in-out;
-	border-radius:.25rem;
-	border:none;
-	z-index:20;
-}
-.next-lightbox, .prev-lightbox{
-	top:45%;
-}
-.close-lightbox{
-	top:20px;
-	right:20px;
-}
-.next-lightbox{
-	right:25px;
-}
-.prev-lightbox{
-	left:25px;
-}
-.lightbox-prev-icon,.lightbox-next-icon,.lightbox-close-icon{
-	fill:none;
-	stroke: #fff;
-	stroke-width: 3px;
-	fill-rule: evenodd;
-	stroke-linecap:round;
-}
-.lightbox-close-svg{
-	pointer-events:none;
-}
-
-/* Framless */
-.frameless-lb{
-	border-radius: 0;
-	border:none;
-}
-.frameless-lb .modal-body{
-	padding:0;
-}
-.frameless-lb .lightbox-caption{
-	left:0;
-	right:0;
-	bottom:-16px;
 }
 
 /* = Custom Styling
@@ -990,7 +855,7 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 .h1-3-style{
 	font-family:"Poppins";
 	font-weight:100;
-	font-size:36px;
+	font-size:48px;
 }
 .p-53-style{
 	font-size:12px;
@@ -1265,8 +1130,8 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 .img-157-style{
 	width:300px;
 }
-.img-39-style{
-	width:200px;
+.img-198-style{
+	width:150px;
 }
 
 /* = Colour
@@ -1328,20 +1193,6 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 .tc-6728{
 	color:var(--swatch-var-6728)!important;
 }
-.tc-7376{
-	color:var(--swatch-var-7376)!important;
-}
-
-/* Button colour styles */
-
-.btn-c-3409{
-	background:var(--swatch-var-3409);
-	color:rgba(0,0,0,.5)!important;
-}
-.btn-c-3409:hover{
-	background:#7B491E!important;
-	color:rgba(0,0,0,.5)!important;
-}
 
 /* Link colour styles */
 
@@ -1356,13 +1207,6 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 
 .bg-01-Minimalist-20House-20copy{
 	background-image:url("img/01_Minimalist%20House%20copy.webp");
-}
-.bg-IMG-7394-20copy{
-	background-image:url("img/IMG_7394%20copy.jpg");
-	background-image: -webkit-image-set(url("img/IMG_7394%20copy.webp") 1x,
-url("img/IMG_7394%20copy.webp") 2x);background-image: image-set(url("img/IMG_7394%20copy.jpg") 1x,
-url("img/IMG_7394%20copy.jpg") 2x,url("img/IMG_7394%20copy.webp") 1x,
-url("img/IMG_7394%20copy.webp") 2x);
 }
 .bg-07-Moscow-20Silos-20copy-202{
 	background-image:url("img/07_Moscow%20Silos%20copy%202.jpg");
@@ -1395,12 +1239,12 @@ url("img/08_SKYLINE%20COLLEGE%20e%20copy%20.webp") 2x);
 .bg-01-Minimalist-20House-20copy{
 	background-image:url("img/01_Minimalist%20House%20copy.webp");
 }
-.bg-KIWI-2003{
-	background-image:url("img/KIWI%2003.png");
-	background-image: -webkit-image-set(url("img/KIWI%2003.webp") 1x,
-url("img/KIWI%2003.webp") 2x);background-image: image-set(url("img/KIWI%2003.png") 1x,
-url("img/KIWI%2003.png") 2x,url("img/KIWI%2003.webp") 1x,
-url("img/KIWI%2003.webp") 2x);
+.bg-KIWI-2004{
+	background-image:url("img/KIWI%2004.png");
+	background-image: -webkit-image-set(url("img/KIWI%2004.webp") 1x,
+url("img/KIWI%2004.webp") 2x);background-image: image-set(url("img/KIWI%2004.png") 1x,
+url("img/KIWI%2004.png") 2x,url("img/KIWI%2004.webp") 1x,
+url("img/KIWI%2004.webp") 2x);
 }
 
 
