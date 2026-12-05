@@ -1196,11 +1196,14 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 .tc-4213{
 	color:var(--swatch-var-4213)!important;
 }
-.tc-7343{
-	color:var(--swatch-var-7343)!important;
-}
 .tc-6728{
 	color:var(--swatch-var-6728)!important;
+}
+.tc-2668{
+	color:var(--swatch-var-2668)!important;
+}
+.tc-7343{
+	color:var(--swatch-var-7343)!important;
 }
 
 /* Link colour styles */
@@ -1248,12 +1251,12 @@ url("img/08_SKYLINE%20COLLEGE%20e%20copy%20.webp") 2x);
 .bg-01-Minimalist-20House-20copy{
 	background-image:url("img/01_Minimalist%20House%20copy.webp");
 }
-.bg-KIWI-2003{
-	background-image:url("img/KIWI%2003.png");
-	background-image: -webkit-image-set(url("img/KIWI%2003.webp") 1x,
-url("img/KIWI%2003.webp") 2x);background-image: image-set(url("img/KIWI%2003.png") 1x,
-url("img/KIWI%2003.png") 2x,url("img/KIWI%2003.webp") 1x,
-url("img/KIWI%2003.webp") 2x);
+.bg-d7ccf9d2d9f133394390387c3d99690cff35bb8d5244e83dcac6109adb8e3379{
+	background-image:url("img/d7ccf9d2d9f133394390387c3d99690cff35bb8d5244e83dcac6109adb8e3379.jpg");
+	background-image: -webkit-image-set(url("img/d7ccf9d2d9f133394390387c3d99690cff35bb8d5244e83dcac6109adb8e3379.webp") 1x,
+url("img/d7ccf9d2d9f133394390387c3d99690cff35bb8d5244e83dcac6109adb8e3379.webp") 2x);background-image: image-set(url("img/d7ccf9d2d9f133394390387c3d99690cff35bb8d5244e83dcac6109adb8e3379.jpg") 1x,
+url("img/d7ccf9d2d9f133394390387c3d99690cff35bb8d5244e83dcac6109adb8e3379.jpg") 2x,url("img/d7ccf9d2d9f133394390387c3d99690cff35bb8d5244e83dcac6109adb8e3379.webp") 1x,
+url("img/d7ccf9d2d9f133394390387c3d99690cff35bb8d5244e83dcac6109adb8e3379.webp") 2x);
 }
 
 

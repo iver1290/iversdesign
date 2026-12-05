@@ -10,11 +10,11 @@
 	<image:title>46_Notch+Notch</image:title>
 	</image:image>
 	<image:image>
-	<image:loc>www.iversdesign.com/img/Ivers%20Design%20Logo-01.png</image:loc>
+	<image:loc>www.iversdesign.com/img/Ivers%20Design%20Logo%20white-02.png</image:loc>
 	<image:title>logo</image:title>
 	</image:image>
 	<image:image>
-	<image:loc>www.iversdesign.com/img/Ivers%20Design%20Logo-01.webp</image:loc>
+	<image:loc>www.iversdesign.com/img/Ivers%20Design%20Logo%20white-02.webp</image:loc>
 	<image:title>logo</image:title>
 	</image:image>
 	<image:image>
@@ -64,14 +64,6 @@
 	<image:image>
 	<image:loc>www.iversdesign.com/img/STUDIO%20PARTITIONS.webp</image:loc>
 	<image:title>brew techniques</image:title>
-	</image:image>
-	<image:image>
-	<image:loc>www.iversdesign.com/img/Ivers%20Design%20Logo%20white-02.png</image:loc>
-	<image:title>coffee logo</image:title>
-	</image:image>
-	<image:image>
-	<image:loc>www.iversdesign.com/img/Ivers%20Design%20Logo%20white-02.webp</image:loc>
-	<image:title>coffee logo</image:title>
 	</image:image>
 	<image:image>
 	<image:loc>www.iversdesign.com/img/FREEMONT%20COMMUNITY%20CENTER.webp</image:loc>
@@ -390,6 +382,14 @@
 	<image:image>
 	<image:loc>www.iversdesign.com/img/WORKSHOP.webp</image:loc>
 	<image:title>WORKSHOP</image:title>
+	</image:image>
+	<image:image>
+	<image:loc>www.iversdesign.com/img/Ivers%20Design%20Logo-01.png</image:loc>
+	<image:title>Ivers Design Logo 01</image:title>
+	</image:image>
+	<image:image>
+	<image:loc>www.iversdesign.com/img/Ivers%20Design%20Logo-01.webp</image:loc>
+	<image:title>Ivers Design Logo 01</image:title>
 	</image:image>
 	<image:image>
 	<image:loc>www.iversdesign.com/img/</image:loc>
