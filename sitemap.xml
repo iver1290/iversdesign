@@ -114,7 +114,11 @@
 	<image:title>coffee logo</image:title>
 	</image:image>
 	<image:image>
-	<image:loc>www.iversdesign.com/img/Cube_to_Twisted_Frame_Tower.gif</image:loc>
+	<image:loc>www.iversdesign.com/img/placeholder-image.png</image:loc>
+	<image:title>Cube_to_Twisted_Frame_Tower</image:title>
+	</image:image>
+	<image:image>
+	<image:loc>www.iversdesign.com/img/placeholder-image.webp</image:loc>
 	<image:title>Cube_to_Twisted_Frame_Tower</image:title>
 	</image:image>
 	<image:image>
