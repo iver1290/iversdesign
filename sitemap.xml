@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url>
 	<loc>www.iversdesign.com</loc>
-	<lastmod>2026-12-04</lastmod>
+	<lastmod>2026-12-05</lastmod>
 	<changefreq>Weekly</changefreq>
 	<priority>1.0</priority>
 	<image:image>
@@ -18,11 +18,11 @@
 	<image:title>logo</image:title>
 	</image:image>
 	<image:image>
-	<image:loc>www.iversdesign.com/img/cb9d302cbd1ea8520aa7f951ba8a2adf6ad61238f2a905c4b408f9214998ce6f.jpg</image:loc>
+	<image:loc>www.iversdesign.com/img/08_SKYLINE%20COLLEGE%20e%20copy%20.jpg</image:loc>
 	<image:title>06_SJSU copy</image:title>
 	</image:image>
 	<image:image>
-	<image:loc>www.iversdesign.com/img/cb9d302cbd1ea8520aa7f951ba8a2adf6ad61238f2a905c4b408f9214998ce6f.webp</image:loc>
+	<image:loc>www.iversdesign.com/img/08_SKYLINE%20COLLEGE%20e%20copy%20.webp</image:loc>
 	<image:title>06_SJSU copy</image:title>
 	</image:image>
 	<image:image>
@@ -50,7 +50,11 @@
 	<image:title>IMG_7394 copy</image:title>
 	</image:image>
 	<image:image>
-	<image:loc>www.iversdesign.com/img/FREEMONT%20THUMBNAIL.webp</image:loc>
+	<image:loc>www.iversdesign.com/img/639f2ff284172122dc516dad50f0d90db433d3508ab40979e57f47a29bd628e3.jpg</image:loc>
+	<image:title>coffee community</image:title>
+	</image:image>
+	<image:image>
+	<image:loc>www.iversdesign.com/img/639f2ff284172122dc516dad50f0d90db433d3508ab40979e57f47a29bd628e3.webp</image:loc>
 	<image:title>coffee community</image:title>
 	</image:image>
 	<image:image>
@@ -128,7 +132,7 @@
 </url>
 <url>
 	<loc>www.iversdesign.com/product-design.html</loc>
-	<lastmod>2026-12-04</lastmod>
+	<lastmod>2026-12-05</lastmod>
 	<changefreq>Weekly</changefreq>
 	<priority>0.5</priority>
 	<image:image>
@@ -398,7 +402,7 @@
 </url>
 <url>
 	<loc>www.iversdesign.com/work-portfolio.html</loc>
-	<lastmod>2026-12-04</lastmod>
+	<lastmod>2026-12-05</lastmod>
 	<changefreq>Weekly</changefreq>
 	<priority>0.5</priority>
 	<image:image>
@@ -574,14 +578,6 @@
 	<image:title>7a831e55e6993cbf2691201e1c0827aa437b5b11eb61230b1de6151db2c97d1b</image:title>
 	</image:image>
 	<image:image>
-	<image:loc>www.iversdesign.com/img/08_SKYLINE%20COLLEGE%20e%20copy%20.jpg</image:loc>
-	<image:title>29fc4edb9e37f0917a800b9d11db0175ce491c99566209b0d43c57d976932743</image:title>
-	</image:image>
-	<image:image>
-	<image:loc>www.iversdesign.com/img/08_SKYLINE%20COLLEGE%20e%20copy%20.webp</image:loc>
-	<image:title>29fc4edb9e37f0917a800b9d11db0175ce491c99566209b0d43c57d976932743</image:title>
-	</image:image>
-	<image:image>
 	<image:loc>www.iversdesign.com/img/01_NORTH%20PORTLAND%20AQUATIC%20CENTER%20copy.webp</image:loc>
 	<image:title>8b253981e7e8a1491468cb3d3d77dce29a752f5d7182ab0ce65c0f683ccfd054</image:title>
 	</image:image>
@@ -636,14 +632,6 @@
 	<image:image>
 	<image:loc>www.iversdesign.com/img/63a363c58cc019819474964a6881acbad747323f25ef64c63ef498af66314aac.webp</image:loc>
 	<image:title>63a363c58cc019819474964a6881acbad747323f25ef64c63ef498af66314aac</image:title>
-	</image:image>
-	<image:image>
-	<image:loc>www.iversdesign.com/img/639f2ff284172122dc516dad50f0d90db433d3508ab40979e57f47a29bd628e3.jpg</image:loc>
-	<image:title>639f2ff284172122dc516dad50f0d90db433d3508ab40979e57f47a29bd628e3</image:title>
-	</image:image>
-	<image:image>
-	<image:loc>www.iversdesign.com/img/639f2ff284172122dc516dad50f0d90db433d3508ab40979e57f47a29bd628e3.webp</image:loc>
-	<image:title>639f2ff284172122dc516dad50f0d90db433d3508ab40979e57f47a29bd628e3</image:title>
 	</image:image>
 	<image:image>
 	<image:loc>www.iversdesign.com/img/ba94fbd5f2ac235243d2b8e4eba54d4c9714e6a0e455ef144330f4c0580eec26%20copy.jpg</image:loc>
