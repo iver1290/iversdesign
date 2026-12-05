@@ -585,15 +585,15 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 	font-weight:100;
 }
 .img-style{
-	width:1000px;
-	height:210px;
+	width:330px;
+	height:220px;
 }
 .img-coffee-central-style{
 	width:500px;
-	height:210px;
+	height:220px;
 }
 .img-3-style{
-	height:210px;
+	height:220px;
 	width:330px;
 }
 .img-our-coffee-style{
@@ -1127,7 +1127,7 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 	font-size:14px;
 }
 .p-style{
-	font-size:20px;
+	font-size:16px;
 }
 .img-157-style{
 	width:300px;
@@ -1139,7 +1139,7 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 	font-size:18px;
 }
 .img-bloc-40-style{
-	width:400px;
+	width:300px;
 	height:400px;
 }
 
